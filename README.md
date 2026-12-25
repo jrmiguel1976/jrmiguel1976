@@ -1,6 +1,6 @@
 ### Hi, I'm Miguel (`jrmiguel1976`)
 
-**BLUF:** Messaging and authentication specialist. I manage and automate Microsoft Exchange, M365 ExO, and on-prem/cloud systems as code.
+Messaging and authentication specialist. I manage and automate Microsoft Exchange, M365 ExO, and on-prem/cloud systems as code.
 
 ---
 
